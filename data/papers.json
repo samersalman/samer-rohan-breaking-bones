@@ -4,37 +4,30 @@
   },
   "papers": [
     {
+      "id": "10.3390/a19121056",
+      "doi": "10.3390/a19121056",
+      "title": "Explainable Artificial Intelligence for Seizure Frequency Extraction from Unstructured Clinical Notes",
       "headline": "",
+      "journal": "Algorithms",
+      "date": "2026-11-30",
+      "month": 11,
+      "year": 2026,
+      "authors": [
+        "Adithya Nair",
+        "Samer G. Salman",
+        "Jerlin Joseph",
+        "Vandana Venkatesh",
+        "Zulfi Haneef"
+      ],
+      "url": "https://doi.org/10.3390/a19121056",
       "bottomLine": "Summary coming.",
       "takeaways": [],
       "technical": "",
       "tags": [],
       "status": "published",
-      "source": "manual",
-      "instagram": "",
-      "dateLocked": true,
-      "date": "2026-11-24",
-      "month": 11,
-      "year": 2026,
-      "id": "10.1016/j.injury.2026.113938",
-      "doi": "10.1016/j.injury.2026.113938",
-      "title": "Scooter-Related Trauma: Age Differences, Fracture Patterns, and Hospital Payment Burden",
-      "journal": "Injury",
-      "authors": [
-        "Samer G. Salman",
-        "Rohan A. Phadke",
-        "Krishna K. Anand",
-        "John R. Dawson"
-      ],
-      "url": "https://doi.org/10.1016/j.injury.2026.113938",
       "reviewed": false,
-      "summary": "Researchers studied 20,647 scooter injuries seen at US trauma centers from 2017 to 2024. Children were mostly hurt falling off kick scooters, while electric scooter riders were older, typically around 31. Eight in 10 broke a bone and more than 1 in 4 had a brain injury. Prevention, like helmets, could spare families serious injuries.",
-      "topics": [
-        "ortho"
-      ],
-      "subtopics": [
-        "trauma"
-      ]
+      "source": "orcid",
+      "instagram": ""
     },
     {
       "headline": "",
@@ -91,40 +84,6 @@
       "date": "2026-11-24",
       "month": 11,
       "year": 2026,
-      "id": "10.1213/ANE.0000000000008450",
-      "doi": "10.1213/ANE.0000000000008450",
-      "title": "Chronic Opioid Exposure Modifies the Association Between Preoperative Serum Albumin and 30-Day Readmission After Inpatient Surgery: A Cohort Study in the All of Us Research Program",
-      "journal": "Anesthesia & Analgesia",
-      "authors": [
-        "Neil Panwalker",
-        "Samer G. Salman",
-        "Rohan A. Phadke",
-        "Joseph Donnelly"
-      ],
-      "url": "https://doi.org/10.1213/ANE.0000000000008450",
-      "pmid": "43078086",
-      "reviewed": true,
-      "summary": "Researchers studied 42,239 adults having inpatient surgery in a national research program. Low albumin, a blood protein often used to judge surgical risk, went with more hospital returns within 30 days, but only in people taking opioids long term. It does not prove cause. It may help doctors read a routine blood test more carefully before surgery.",
-      "topics": [
-        "ortho"
-      ],
-      "subtopics": [
-        "periop"
-      ]
-    },
-    {
-      "headline": "",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "source": "manual",
-      "instagram": "",
-      "dateLocked": true,
-      "date": "2026-11-24",
-      "month": 11,
-      "year": 2026,
       "id": "10.1016/j.arth.2026.11.082",
       "doi": "10.1016/j.arth.2026.11.082",
       "title": "Evolution of Research Topics in Arthroplasty: A Machine Learning Analysis of Over 10,000 Journal of Arthroplasty Publications (2005 to 2026)",
@@ -163,14 +122,47 @@
       "date": "2026-11-24",
       "month": 11,
       "year": 2026,
-      "id": "10.1016/j.injury.2026.113939",
-      "doi": "10.1016/j.injury.2026.113939",
-      "title": "Response to Letter to the Editor regarding “The fracture orthopedic risk of non-home discharge (FORD) score: a novel bedside predictive tool for non-home discharge in orthopedic trauma patients.”",
+      "id": "10.1016/j.injury.2026.113938",
+      "doi": "10.1016/j.injury.2026.113938",
+      "title": "Scooter-Related Trauma: Age Differences, Fracture Patterns, and Hospital Payment Burden",
       "journal": "Injury",
       "authors": [
         "Samer G. Salman",
         "Rohan A. Phadke",
-        "Theodore Carlin",
+        "Krishna K. Anand",
+        "John R. Dawson"
+      ],
+      "url": "https://doi.org/10.1016/j.injury.2026.113938",
+      "reviewed": false,
+      "summary": "Researchers studied 20,647 scooter injuries seen at US trauma centers from 2017 to 2024. Children were mostly hurt falling off kick scooters, while electric scooter riders were older, typically around 31. Eight in 10 broke a bone and more than 1 in 4 had a brain injury. Prevention, like helmets, could spare families serious injuries.",
+      "topics": [
+        "ortho"
+      ],
+      "subtopics": [
+        "trauma"
+      ]
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-11-24",
+      "month": 11,
+      "year": 2026,
+      "id": "10.1016/j.injury.2026.113939",
+      "doi": "10.1016/j.injury.2026.113939",
+      "title": "Response to Letter to the Editor regarding \"The fracture orthopedic risk of non-home discharge (FORD) score: A novel bedside predictive tool for non-home discharge in orthopedic trauma patients\"",
+      "journal": "Injury",
+      "authors": [
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Theodore E. Carlin",
         "Jose Ramirez",
         "Jose E. Mendez-Reyes",
         "Marcus K. Hoffman",
@@ -201,7 +193,42 @@
         "trauma",
         "prediction"
       ],
-      "summary": "Two researchers wrote to the journal with questions about the FORD score, a tool that flags which fracture patients may need rehab or nursing care after the hospital. The authors replied that the cutoff is 4 points, that a high score should prompt a closer look rather than decide where a patient goes, and that it needs testing at other hospitals. Clear limits help tools be used safely."
+      "summary": "Two researchers wrote to the journal with questions about the FORD score, a tool that flags which fracture patients may need rehab or nursing care after the hospital. The authors replied that the cutoff is 4 points, that a high score should prompt a closer look rather than decide where a patient goes, and that it needs testing at other hospitals. Clear limits help tools be used safely.",
+      "pmid": "43103964"
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-11-24",
+      "month": 11,
+      "year": 2026,
+      "id": "10.1213/ANE.0000000000008450",
+      "doi": "10.1213/ane.0000000000008450",
+      "title": "Chronic Opioid Exposure Modifies the Association Between Preoperative Serum Albumin and 30-Day Readmission After Inpatient Surgery: A Cohort Study in the All of Us Research Program",
+      "journal": "Anesthesia & Analgesia",
+      "authors": [
+        "Neil Panwalker",
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Joseph Donnelly"
+      ],
+      "url": "https://doi.org/10.1213/ane.0000000000008450",
+      "pmid": "43078086",
+      "reviewed": true,
+      "summary": "Researchers studied 42,239 adults having inpatient surgery in a national research program. Low albumin, a blood protein often used to judge surgical risk, went with more hospital returns within 30 days, but only in people taking opioids long term. It does not prove cause. It may help doctors read a routine blood test more carefully before surgery.",
+      "topics": [
+        "ortho"
+      ],
+      "subtopics": [
+        "periop"
+      ]
     },
     {
       "id": "10.1007/s11914-026-00999-6",
@@ -237,6 +264,42 @@
         "spine",
         "bone-health"
       ]
+    },
+    {
+      "id": "10.1093/intbio/zyag025",
+      "doi": "10.1093/intbio/zyag025",
+      "title": "Spaceflight is associated with mitochondrial oxidative phosphorylation suppression and immune dysregulation that persist after return: a cross-mission transcriptomic analysis",
+      "headline": "",
+      "journal": "Integrative Biology",
+      "date": "2026-11-16",
+      "month": 11,
+      "year": 2026,
+      "authors": [
+        "Alexia Tasoula",
+        "Ethan Waisberg",
+        "Samer G Salman",
+        "Schuyler L R Patton",
+        "Amita Pal",
+        "Joseph W Guarnieri"
+      ],
+      "url": "https://doi.org/10.1093/intbio/zyag025",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": true,
+      "source": "orcid",
+      "instagram": "",
+      "pmid": "43038107",
+      "summary": "Researchers combined gene activity data from 70 spaceflight comparisons across 21 tissues, including mouse studies. Genes for cell energy production were turned down in flight, more so with higher radiation, and stayed low after return in high-exposure datasets. It may help keep future space travelers healthy on long missions.",
+      "topics": [
+        "space"
+      ],
+      "subtopics": [
+        "space-molecular"
+      ],
+      "dateLocked": true
     },
     {
       "id": "10.1177/21925682261509579",
@@ -2376,42 +2439,6 @@
         "space-outcomes",
         "discovery"
       ]
-    },
-    {
-      "id": "10.1093/intbio/zyag025",
-      "doi": "10.1093/intbio/zyag025",
-      "title": "Spaceflight is associated with mitochondrial oxidative phosphorylation suppression and immune dysregulation that persist after return: a cross-mission transcriptomic analysis",
-      "headline": "",
-      "journal": "Integrative Biology",
-      "date": "2026-11-16",
-      "month": 11,
-      "year": 2026,
-      "authors": [
-        "Alexia Tasoula",
-        "Ethan Waisberg",
-        "Samer G Salman",
-        "Schuyler L R Patton",
-        "Amita Pal",
-        "Joseph W Guarnieri"
-      ],
-      "url": "https://doi.org/10.1093/intbio/zyag025",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "reviewed": true,
-      "source": "orcid",
-      "instagram": "",
-      "pmid": "43038107",
-      "summary": "Researchers combined gene activity data from 70 spaceflight comparisons across 21 tissues, including mouse studies. Genes for cell energy production were turned down in flight, more so with higher radiation, and stayed low after return in high-exposure datasets. It may help keep future space travelers healthy on long missions.",
-      "topics": [
-        "space"
-      ],
-      "subtopics": [
-        "space-molecular"
-      ],
-      "dateLocked": true
     }
   ]
 }
