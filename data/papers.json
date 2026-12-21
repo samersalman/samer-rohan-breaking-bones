@@ -13,6 +13,121 @@
       "source": "manual",
       "instagram": "",
       "dateLocked": true,
+      "date": "2026-12-21",
+      "month": 12,
+      "year": 2026,
+      "id": "10.1007/s43390-026-01615-4",
+      "doi": "10.1007/s43390-026-01615-4",
+      "title": "Preoperative health profiles added no detectable risk information beyond ASA class and frailty in long-construct thoracolumbar fusion: a national cohort study",
+      "journal": "Spine Deformity",
+      "authors": [
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Krishna K. Anand",
+        "Samuel P. Alfonsi III",
+        "Alec Friswold",
+        "Abhinav K. Sharma",
+        "Sri Tummalla",
+        "Firas Batrash",
+        "David Gibbs",
+        "Sainyam Galhotra",
+        "Ajay Tripuraneni",
+        "Margaret A. Baldwin",
+        "James Rizkalla",
+        "Bassel G. Diebo",
+        "Alan H. Daniels",
+        "Nathan J. Lee"
+      ],
+      "url": "https://doi.org/10.1007/s43390-026-01615-4",
+      "reviewed": true,
+      "summary": "We studied 9,941 adults having long spinal fusion surgery in a national registry. We grouped patients by 13 health measures, then tested the groups on newer patients. The groups told us nothing beyond surgery type, anesthesia risk class and frailty. Simple, familiar risk measures still do the job for counseling patients.",
+      "topics": [
+        "ortho",
+        "ai"
+      ],
+      "subtopics": [
+        "spine",
+        "prediction"
+      ]
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-12-05",
+      "month": 12,
+      "year": 2026,
+      "id": "10.1016/j.jseint.2026.101992",
+      "doi": "10.1016/j.jseint.2026.101992",
+      "title": "Cost-Utility Analysis of Surgical Strategies for Massive Irreparable Rotator Cuff Tears: A Markov Cost-Utility Analysis",
+      "journal": "JSES International",
+      "authors": [
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Benjamin Fiedler",
+        "Sameer R. Khawaja",
+        "Eric Azua",
+        "T. Bradley Edwards"
+      ],
+      "url": "https://doi.org/10.1016/j.jseint.2026.101992",
+      "reviewed": true,
+      "summary": "We compared three treatments for large rotator cuff tears that cannot be repaired: a graft-based reconstruction, reverse shoulder replacement, and partial repair with a platelet-rich injection. Over a lifetime the graft option was slightly ahead, but results were nearly tied. The best choice depends on a patient's age and goals.",
+      "topics": [
+        "ortho"
+      ],
+      "subtopics": [
+        "shoulder-elbow"
+      ]
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-12-21",
+      "month": 12,
+      "year": 2026,
+      "id": "10.3390/biomedicines14123041",
+      "doi": "10.3390/biomedicines14123041",
+      "title": "Early Levetiracetam Prophylaxis and Delirium After Acute Brain Injury: Triangulating Critical Care Data, Drug-Target Mendelian Randomization, and Interactome Analysis",
+      "journal": "Biomedicines",
+      "authors": [
+        "Zane G. Salman",
+        "Ryan T. Zeitouny",
+        "Samer G. Salman",
+        "Ajay Tripuraneni"
+      ],
+      "url": "https://doi.org/10.3390/biomedicines14123041",
+      "reviewed": true,
+      "summary": "We studied adults in intensive care after a brain injury who received a common anti-seizure drug early. They were more likely to have delirium, but mostly patients who were already delirious, so new delirium was not clearly linked to the drug. Doctors should weigh this when choosing seizure prevention.",
+      "topics": [
+        "ai"
+      ],
+      "subtopics": [
+        "discovery"
+      ]
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
       "date": "2026-12-09",
       "month": 12,
       "year": 2026,
