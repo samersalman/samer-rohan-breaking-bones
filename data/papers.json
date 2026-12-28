@@ -4,6 +4,135 @@
   },
   "papers": [
     {
+      "id": "10.1016/j.spinee.2026.06.010",
+      "doi": "10.1016/j.spinee.2026.06.010",
+      "title": "Long-term outcomes of lumbar total disc arthroplasty and hybrid constructs: a systematic review",
+      "headline": "",
+      "journal": "The Spine Journal",
+      "date": "2027-01-01",
+      "month": 1,
+      "year": 2027,
+      "authors": [
+        "Samer G. Salman",
+        "Rohan Phadke",
+        "Rahul Kumar",
+        "Karmen Gill",
+        "Swapna Vaja",
+        "Nathan J. Lee",
+        "Christopher Bono"
+      ],
+      "url": "https://doi.org/10.1016/j.spinee.2026.06.010",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": true,
+      "source": "orcid",
+      "instagram": "",
+      "pmid": "42314842",
+      "summary": "Researchers reviewed 18 studies of 3,346 people who had artificial disc replacement for low back pain, followed five or more years on average. Pain and function stayed improved, and repeat surgery rates were mostly low. It did not clearly prevent later wear in nearby discs. This may help patients weigh motion-preserving surgery.",
+      "topics": [
+        "ortho"
+      ],
+      "subtopics": [
+        "spine"
+      ]
+    },
+    {
+      "id": "10.3390/complications0004666498",
+      "doi": "10.3390/complications0004666498",
+      "title": "Neuraxial Versus General Anesthesia and Postoperative Adverse Events After Hip and Knee Arthroplasty: A Retrospective Cohort Study Using INSPIRE",
+      "headline": "",
+      "journal": "Complications",
+      "date": "2026-12-26",
+      "month": 12,
+      "year": 2026,
+      "authors": [
+        "Zane G. Salman",
+        "Ryan T. Zeitouny",
+        "Neil Panwalker",
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Anthony Shatby",
+        "Zain Baki",
+        "Camila Hernandez",
+        "Kirk Jackson"
+      ],
+      "url": "https://doi.org/10.3390/complications0004666498",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": false,
+      "source": "orcid",
+      "instagram": ""
+    },
+    {
+      "id": "10.3390/opt0004726230",
+      "doi": "10.3390/opt0004726230",
+      "title": "External Validation of an Optical-Metric Reliability Gate for Detecting Instrument Segmentation Failure in Endoscopic Spine Surgery",
+      "headline": "",
+      "journal": "Optics",
+      "date": "2026-12-25",
+      "month": 12,
+      "year": 2026,
+      "authors": [
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Zane G. Salman",
+        "Ryan T. Zeitouny",
+        "Sai M. Yedupati",
+        "Joshua Ong",
+        "Alireza Tavakkoli",
+        "Sainyam Galhotra",
+        "Ajay Tripuraneni",
+        "James Rizkalla"
+      ],
+      "url": "https://doi.org/10.3390/opt0004726230",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": false,
+      "source": "orcid",
+      "instagram": ""
+    },
+    {
+      "id": "10.1177/21925682261518535",
+      "doi": "10.1177/21925682261518535",
+      "title": "Tracheostomy Timing and Ventilator-Associated Pneumonia in Mechanically Ventilated Children with Traumatic Spinal Injury",
+      "headline": "",
+      "journal": "Global Spine Journal",
+      "date": "2026-12-22",
+      "month": 12,
+      "year": 2026,
+      "authors": [
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Sri Tummala",
+        "Krishna K. Anand",
+        "Firas Batrash",
+        "Samuel P. Alfonsi",
+        "James Rizkalla",
+        "Bassel G. Diebo",
+        "Alan H. Daniels",
+        "Margaret A. Baldwin"
+      ],
+      "url": "https://doi.org/10.1177/21925682261518535",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": false,
+      "source": "orcid",
+      "instagram": "",
+      "pmid": "43226465"
+    },
+    {
       "headline": "",
       "bottomLine": "Summary coming.",
       "takeaways": [],
@@ -24,7 +153,7 @@
         "Samer G. Salman",
         "Rohan A. Phadke",
         "Krishna K. Anand",
-        "Samuel P. Alfonsi III",
+        "Samuel P. Alfonsi",
         "Alec Friswold",
         "Abhinav K. Sharma",
         "Sri Tummalla",
@@ -48,6 +177,175 @@
       "subtopics": [
         "spine",
         "prediction"
+      ],
+      "pmid": "43224148"
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-12-21",
+      "month": 12,
+      "year": 2026,
+      "id": "10.3390/biomedicines14123041",
+      "doi": "10.3390/biomedicines14123041",
+      "title": "Early Levetiracetam Prophylaxis and Delirium After Acute Brain Injury: Triangulating Critical Care Data, Drug-Target Mendelian Randomization, and Interactome Analysis",
+      "journal": "Biomedicines",
+      "authors": [
+        "Zane G. Salman",
+        "Ryan T. Zeitouny",
+        "Samer G. Salman",
+        "Ajay Tripuraneni"
+      ],
+      "url": "https://doi.org/10.3390/biomedicines14123041",
+      "reviewed": true,
+      "summary": "We studied adults in intensive care after a brain injury who received a common anti-seizure drug early. They were more likely to have delirium, but mostly patients who were already delirious, so new delirium was not clearly linked to the drug. Doctors should weigh this when choosing seizure prevention.",
+      "topics": [
+        "ai"
+      ],
+      "subtopics": [
+        "discovery"
+      ]
+    },
+    {
+      "id": "10.1126/sciadv.aeh2931",
+      "doi": "10.1126/sciadv.aeh2931",
+      "title": "Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects",
+      "headline": "",
+      "journal": "Science Advances",
+      "date": "2026-12-18",
+      "month": 12,
+      "year": 2026,
+      "authors": [
+        "Sophie M. Morgani",
+        "Kevin Leclerc",
+        "Gabrielle Pack",
+        "Raven Weng",
+        "Ziyan Lin",
+        "Margaux Sambon",
+        "Matthew Rytel",
+        "Rohan Phadke",
+        "Aristotelis Tsirigos",
+        "Philipp Leucht"
+      ],
+      "url": "https://doi.org/10.1126/sciadv.aeh2931",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": false,
+      "source": "orcid",
+      "instagram": "",
+      "pmid": "43210896"
+    },
+    {
+      "id": "10.1152/japplphysiol.90368.2026",
+      "doi": "10.1152/japplphysiol.90368.2026",
+      "title": "Human Cancer Risk from Space Radiation Beyond Low Earth Orbit: Mechanisms, Evidence, and Countermeasures for Deep Space Exploration",
+      "headline": "",
+      "journal": "Journal of Applied Physiology",
+      "date": "2026-12-15",
+      "month": 12,
+      "year": 2026,
+      "authors": [
+        "Samer G. Salman",
+        "Ethan Waisberg",
+        "Verónica Castañeda",
+        "Rohan A. Phadke",
+        "Abudala Sualé",
+        "Schuyler L. R. Patton",
+        "Amita Pal",
+        "Jakub Mieczkowski",
+        "Christine E. Hellweg",
+        "Khin Zar Win Pyae",
+        "Joseph W. Guarnieri"
+      ],
+      "url": "https://doi.org/10.1152/japplphysiol.90368.2026",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": false,
+      "source": "orcid",
+      "instagram": "",
+      "pmid": "43192097"
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-12-09",
+      "month": 12,
+      "year": 2026,
+      "id": "10.1007/s10143-026-04651-w",
+      "doi": "10.1007/s10143-026-04651-w",
+      "title": "Recorded osteoporosis pharmacotherapy and pseudarthrosis after lumbar fusion: a propensity score-matched association study",
+      "journal": "Neurosurgical Review",
+      "authors": [
+        "Samer G. Salman",
+        "Rohan Phadke",
+        "James Rizkalla",
+        "Nathan J. Lee"
+      ],
+      "url": "https://doi.org/10.1007/s10143-026-04651-w",
+      "reviewed": true,
+      "summary": "We studied adults with osteoporosis who had lower back fusion surgery. Those with a recorded bone medicine had more bones fail to fuse, probably because their bones were already weaker, not because of the medicine. It reminds patients and surgeons that being on treatment does not by itself mean low risk.",
+      "topics": [
+        "ortho"
+      ],
+      "subtopics": [
+        "spine",
+        "bone-health"
+      ],
+      "pmid": "43158906"
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-12-09",
+      "month": 12,
+      "year": 2026,
+      "id": "10.2106/JBJS.RVW.26.00237",
+      "doi": "10.2106/jbjs.rvw.26.00237",
+      "title": "Does Inflammatory Arthritis Modify the Diagnostic Accuracy of Periprosthetic Joint Infection Tests?",
+      "journal": "JBJS Reviews",
+      "authors": [
+        "Samer G. Salman",
+        "Aakash Angirekula",
+        "Rohan A. Phadke",
+        "Anne E. Tatooles",
+        "Sandra Moon",
+        "James Rizkalla"
+      ],
+      "url": "https://doi.org/10.2106/jbjs.rvw.26.00237",
+      "reviewed": true,
+      "summary": "We reviewed 32 studies on testing for infected joint replacements. In people with inflammatory arthritis, common tests seemed to catch infections just as well but raised more false alarms. This may help patients with arthritis and their surgeons double-check a positive result before deciding on more surgery.",
+      "topics": [
+        "ortho"
+      ],
+      "subtopics": [
+        "joint"
       ]
     },
     {
@@ -86,139 +384,58 @@
       ]
     },
     {
+      "id": "10.1016/j.lssr.2026.12.001",
+      "doi": "10.1016/j.lssr.2026.12.001",
+      "title": "Liver Adaptation to Spaceflight: Hepatic Mitochondrial Dysfunction, Metabolic Reprogramming, and Immune Activation",
       "headline": "",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "source": "manual",
-      "instagram": "",
-      "dateLocked": true,
-      "date": "2026-12-21",
+      "journal": "Life Sciences in Space Research",
+      "date": "2026-12-01",
       "month": 12,
       "year": 2026,
-      "id": "10.3390/biomedicines14123041",
-      "doi": "10.3390/biomedicines14123041",
-      "title": "Early Levetiracetam Prophylaxis and Delirium After Acute Brain Injury: Triangulating Critical Care Data, Drug-Target Mendelian Randomization, and Interactome Analysis",
-      "journal": "Biomedicines",
       "authors": [
-        "Zane G. Salman",
-        "Ryan T. Zeitouny",
-        "Samer G. Salman",
-        "Ajay Tripuraneni"
-      ],
-      "url": "https://doi.org/10.3390/biomedicines14123041",
-      "reviewed": true,
-      "summary": "We studied adults in intensive care after a brain injury who received a common anti-seizure drug early. They were more likely to have delirium, but mostly patients who were already delirious, so new delirium was not clearly linked to the drug. Doctors should weigh this when choosing seizure prevention.",
-      "topics": [
-        "ai"
-      ],
-      "subtopics": [
-        "discovery"
-      ]
-    },
-    {
-      "headline": "",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "source": "manual",
-      "instagram": "",
-      "dateLocked": true,
-      "date": "2026-12-09",
-      "month": 12,
-      "year": 2026,
-      "id": "10.2106/JBJS.RVW.26.00237",
-      "doi": "10.2106/JBJS.RVW.26.00237",
-      "title": "Does Inflammatory Arthritis Modify the Diagnostic Accuracy of Periprosthetic Joint Infection Tests? A Systematic Review and Comparative Diagnostic Meta-Analysis",
-      "journal": "JBJS Reviews",
-      "authors": [
-        "Samer G. Salman",
-        "Aakash Angirekula",
-        "Rohan A. Phadke",
-        "Anne E. Tatooles",
-        "Sandra Moon",
-        "James Rizkalla"
-      ],
-      "url": "https://doi.org/10.2106/JBJS.RVW.26.00237",
-      "reviewed": true,
-      "summary": "We reviewed 32 studies on testing for infected joint replacements. In people with inflammatory arthritis, common tests seemed to catch infections just as well but raised more false alarms. This may help patients with arthritis and their surgeons double-check a positive result before deciding on more surgery.",
-      "topics": [
-        "ortho"
-      ],
-      "subtopics": [
-        "joint"
-      ]
-    },
-    {
-      "headline": "",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "source": "manual",
-      "instagram": "",
-      "dateLocked": true,
-      "date": "2026-12-09",
-      "month": 12,
-      "year": 2026,
-      "id": "10.1007/s10143-026-04651-w",
-      "doi": "10.1007/s10143-026-04651-w",
-      "title": "Recorded osteoporosis pharmacotherapy and pseudarthrosis after lumbar fusion: a propensity score-matched association study",
-      "journal": "Neurosurgical Review",
-      "authors": [
-        "Samer G. Salman",
+        "Samer G. Samer",
+        "Ethan Waisberg",
         "Rohan Phadke",
-        "James Rizkalla",
-        "Nathan J. Lee"
+        "Rahul Kumar",
+        "Schuyler L.R. Patton",
+        "Amita Pal",
+        "Joseph W. Guarnieri"
       ],
-      "url": "https://doi.org/10.1007/s10143-026-04651-w",
-      "reviewed": true,
-      "summary": "We studied adults with osteoporosis who had lower back fusion surgery. Those with a recorded bone medicine had more bones fail to fuse, probably because their bones were already weaker, not because of the medicine. It reminds patients and surgeons that being on treatment does not by itself mean low risk.",
-      "topics": [
-        "ortho"
-      ],
-      "subtopics": [
-        "spine",
-        "bone-health"
-      ]
-    },
-    {
-      "headline": "",
+      "url": "https://doi.org/10.1016/j.lssr.2026.12.001",
       "bottomLine": "Summary coming.",
       "takeaways": [],
       "technical": "",
       "tags": [],
       "status": "published",
-      "source": "manual",
-      "instagram": "",
-      "dateLocked": true,
-      "date": "2026-11-24",
+      "reviewed": false,
+      "source": "orcid",
+      "instagram": ""
+    },
+    {
+      "id": "10.3390/a19121056",
+      "doi": "10.3390/a19121056",
+      "title": "Explainable Artificial Intelligence for Seizure Frequency Extraction from Unstructured Clinical Notes",
+      "headline": "",
+      "journal": "Algorithms",
+      "date": "2026-11-30",
       "month": 11,
       "year": 2026,
-      "id": "10.1016/j.injury.2026.113938",
-      "doi": "10.1016/j.injury.2026.113938",
-      "title": "Scooter-Related Trauma: Age Differences, Fracture Patterns, and Hospital Payment Burden",
-      "journal": "Injury",
       "authors": [
+        "Adithya Nair",
         "Samer G. Salman",
-        "Rohan A. Phadke",
-        "Krishna K. Anand",
-        "John R. Dawson"
+        "Jerlin Joseph",
+        "Vandana Venkatesh",
+        "Zulfi Haneef"
       ],
-      "url": "https://doi.org/10.1016/j.injury.2026.113938",
+      "url": "https://doi.org/10.3390/a19121056",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
       "reviewed": false,
-      "summary": "Researchers studied 20,647 scooter injuries seen at US trauma centers from 2017 to 2024. Children were mostly hurt falling off kick scooters, while electric scooter riders were older, typically around 31. Eight in 10 broke a bone and more than 1 in 4 had a brain injury. Prevention, like helmets, could spare families serious injuries.",
-      "topics": [
-        "ortho"
-      ],
-      "subtopics": [
-        "trauma"
-      ]
+      "source": "orcid",
+      "instagram": ""
     },
     {
       "headline": "",
@@ -260,41 +477,8 @@
       "subtopics": [
         "spine",
         "prediction"
-      ]
-    },
-    {
-      "headline": "",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "source": "manual",
-      "instagram": "",
-      "dateLocked": true,
-      "date": "2026-11-24",
-      "month": 11,
-      "year": 2026,
-      "id": "10.1213/ANE.0000000000008450",
-      "doi": "10.1213/ANE.0000000000008450",
-      "title": "Chronic Opioid Exposure Modifies the Association Between Preoperative Serum Albumin and 30-Day Readmission After Inpatient Surgery: A Cohort Study in the All of Us Research Program",
-      "journal": "Anesthesia & Analgesia",
-      "authors": [
-        "Neil Panwalker",
-        "Samer G. Salman",
-        "Rohan A. Phadke",
-        "Joseph Donnelly"
       ],
-      "url": "https://doi.org/10.1213/ANE.0000000000008450",
-      "pmid": "43078086",
-      "reviewed": true,
-      "summary": "Researchers studied 42,239 adults having inpatient surgery in a national research program. Low albumin, a blood protein often used to judge surgical risk, went with more hospital returns within 30 days, but only in people taking opioids long term. It does not prove cause. It may help doctors read a routine blood test more carefully before surgery.",
-      "topics": [
-        "ortho"
-      ],
-      "subtopics": [
-        "periop"
-      ]
+      "pmid": "43238836"
     },
     {
       "headline": "",
@@ -347,14 +531,48 @@
       "date": "2026-11-24",
       "month": 11,
       "year": 2026,
-      "id": "10.1016/j.injury.2026.113939",
-      "doi": "10.1016/j.injury.2026.113939",
-      "title": "Response to Letter to the Editor regarding “The fracture orthopedic risk of non-home discharge (FORD) score: a novel bedside predictive tool for non-home discharge in orthopedic trauma patients.”",
+      "id": "10.1016/j.injury.2026.113938",
+      "doi": "10.1016/j.injury.2026.113938",
+      "title": "Scooter-related trauma: Age differences, fracture patterns, and hospital payment burden",
       "journal": "Injury",
       "authors": [
         "Samer G. Salman",
         "Rohan A. Phadke",
-        "Theodore Carlin",
+        "Krishna K. Anand",
+        "John R. Dawson"
+      ],
+      "url": "https://doi.org/10.1016/j.injury.2026.113938",
+      "reviewed": false,
+      "summary": "Researchers studied 20,647 scooter injuries seen at US trauma centers from 2017 to 2024. Children were mostly hurt falling off kick scooters, while electric scooter riders were older, typically around 31. Eight in 10 broke a bone and more than 1 in 4 had a brain injury. Prevention, like helmets, could spare families serious injuries.",
+      "topics": [
+        "ortho"
+      ],
+      "subtopics": [
+        "trauma"
+      ],
+      "pmid": "43142941"
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-11-24",
+      "month": 11,
+      "year": 2026,
+      "id": "10.1016/j.injury.2026.113939",
+      "doi": "10.1016/j.injury.2026.113939",
+      "title": "Response to Letter to the Editor regarding \"The fracture orthopedic risk of non-home discharge (FORD) score: A novel bedside predictive tool for non-home discharge in orthopedic trauma patients\"",
+      "journal": "Injury",
+      "authors": [
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Theodore E. Carlin",
         "Jose Ramirez",
         "Jose E. Mendez-Reyes",
         "Marcus K. Hoffman",
@@ -385,7 +603,42 @@
         "trauma",
         "prediction"
       ],
-      "summary": "Two researchers wrote to the journal with questions about the FORD score, a tool that flags which fracture patients may need rehab or nursing care after the hospital. The authors replied that the cutoff is 4 points, that a high score should prompt a closer look rather than decide where a patient goes, and that it needs testing at other hospitals. Clear limits help tools be used safely."
+      "summary": "Two researchers wrote to the journal with questions about the FORD score, a tool that flags which fracture patients may need rehab or nursing care after the hospital. The authors replied that the cutoff is 4 points, that a high score should prompt a closer look rather than decide where a patient goes, and that it needs testing at other hospitals. Clear limits help tools be used safely.",
+      "pmid": "43103964"
+    },
+    {
+      "headline": "",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "source": "manual",
+      "instagram": "",
+      "dateLocked": true,
+      "date": "2026-11-24",
+      "month": 11,
+      "year": 2026,
+      "id": "10.1213/ANE.0000000000008450",
+      "doi": "10.1213/ane.0000000000008450",
+      "title": "Chronic Opioid Exposure Modifies the Association Between Preoperative Serum Albumin and 30-Day Readmission After Inpatient Surgery: A Cohort Study in the All of Us Research Program",
+      "journal": "Anesthesia & Analgesia",
+      "authors": [
+        "Neil Panwalker",
+        "Samer G. Salman",
+        "Rohan A. Phadke",
+        "Joseph Donnelly"
+      ],
+      "url": "https://doi.org/10.1213/ane.0000000000008450",
+      "pmid": "43078086",
+      "reviewed": true,
+      "summary": "Researchers studied 42,239 adults having inpatient surgery in a national research program. Low albumin, a blood protein often used to judge surgical risk, went with more hospital returns within 30 days, but only in people taking opioids long term. It does not prove cause. It may help doctors read a routine blood test more carefully before surgery.",
+      "topics": [
+        "ortho"
+      ],
+      "subtopics": [
+        "periop"
+      ]
     },
     {
       "id": "10.1007/s11914-026-00999-6",
@@ -421,6 +674,42 @@
         "spine",
         "bone-health"
       ]
+    },
+    {
+      "id": "10.1093/intbio/zyag025",
+      "doi": "10.1093/intbio/zyag025",
+      "title": "Spaceflight is associated with mitochondrial oxidative phosphorylation suppression and immune dysregulation that persist after return: a cross-mission transcriptomic analysis",
+      "headline": "",
+      "journal": "Integrative Biology",
+      "date": "2026-11-16",
+      "month": 11,
+      "year": 2026,
+      "authors": [
+        "Alexia Tasoula",
+        "Ethan Waisberg",
+        "Samer G Salman",
+        "Schuyler L R Patton",
+        "Amita Pal",
+        "Joseph W Guarnieri"
+      ],
+      "url": "https://doi.org/10.1093/intbio/zyag025",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": true,
+      "source": "orcid",
+      "instagram": "",
+      "pmid": "43038107",
+      "summary": "Researchers combined gene activity data from 70 spaceflight comparisons across 21 tissues, including mouse studies. Genes for cell energy production were turned down in flight, more so with higher radiation, and stayed low after return in high-exposure datasets. It may help keep future space travelers healthy on long missions.",
+      "topics": [
+        "space"
+      ],
+      "subtopics": [
+        "space-molecular"
+      ],
+      "dateLocked": true
     },
     {
       "id": "10.1177/21925682261509579",
@@ -558,9 +847,44 @@
       ]
     },
     {
+      "id": "10.1016/j.ipej.2026.09.005",
+      "doi": "10.1016/j.ipej.2026.09.005",
+      "title": "Dynamic simulation and digital twins in atrial fibrillation: Complementary roles and current limitations",
+      "headline": "",
+      "journal": "Indian Pacing and Electrophysiology Journal",
+      "date": "2026-11-01",
+      "month": 11,
+      "year": 2026,
+      "authors": [
+        "Samer G. Salman",
+        "Isha Tripuraneni",
+        "Sai Madhav Yedupati",
+        "Zane G. Salman",
+        "Ryan T. Zeitouny",
+        "Ajay Tripuraneni"
+      ],
+      "url": "https://doi.org/10.1016/j.ipej.2026.09.005",
+      "bottomLine": "Summary coming.",
+      "takeaways": [],
+      "technical": "",
+      "tags": [],
+      "status": "published",
+      "reviewed": true,
+      "source": "orcid",
+      "instagram": "",
+      "pmid": "42754093",
+      "summary": "Researchers reviewed whether computer simulations and digital twins, which are virtual copies of a patient, could improve care for atrial fibrillation, an irregular heartbeat. Uses so far are mostly early research and procedure planning. These tools have not been proven in routine care. This may help set realistic expectations for personalized heart care.",
+      "topics": [
+        "ai"
+      ],
+      "subtopics": [
+        "language-twins"
+      ]
+    },
+    {
       "id": "10.1016/j.jse.2026.11.029",
       "doi": "10.1016/j.jse.2026.11.029",
-      "title": "Cost-Effectiveness of Open Reduction Internal Fixation Versus Radial Head Arthroplasty for Mason III/IV Radial Head Fractures: A Decision Analytic Markov Model",
+      "title": "Cost-effectiveness of open reduction internal fixation versus radial head arthroplasty for Mason III/IV radial head fractures: a decision analytical Markov model",
       "headline": "",
       "journal": "Journal of Shoulder and Elbow Surgery",
       "date": "2026-11-01",
@@ -895,7 +1219,8 @@
       "subtopics": [
         "space-outcomes",
         "bone-health"
-      ]
+      ],
+      "pmid": "43172988"
     },
     {
       "id": "10.1177/21925682261495118",
@@ -1256,41 +1581,6 @@
       ]
     },
     {
-      "id": "10.1016/j.ipej.2026.09.005",
-      "doi": "10.1016/j.ipej.2026.09.005",
-      "title": "Dynamic simulation and digital twins in atrial fibrillation: Complementary roles and current limitations",
-      "headline": "",
-      "journal": "Indian Pacing and Electrophysiology Journal",
-      "date": "2026-09-01",
-      "month": 9,
-      "year": 2026,
-      "authors": [
-        "Samer G. Salman",
-        "Isha Tripuraneni",
-        "Sai Madhav Yedupati",
-        "Zane G. Salman",
-        "Ryan T. Zeitouny",
-        "Ajay Tripuraneni"
-      ],
-      "url": "https://doi.org/10.1016/j.ipej.2026.09.005",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "reviewed": true,
-      "source": "orcid",
-      "instagram": "",
-      "pmid": "42754093",
-      "summary": "Researchers reviewed whether computer simulations and digital twins, which are virtual copies of a patient, could improve care for atrial fibrillation, an irregular heartbeat. Uses so far are mostly early research and procedure planning. These tools have not been proven in routine care. This may help set realistic expectations for personalized heart care.",
-      "topics": [
-        "ai"
-      ],
-      "subtopics": [
-        "language-twins"
-      ]
-    },
-    {
       "id": "10.1016/j.lssr.2026.03.006",
       "doi": "10.1016/j.lssr.2026.03.006",
       "title": "Musculoskeletal degeneration in space: translational parallels with spaceflight-associated ocular pathology and surgical implications",
@@ -1608,14 +1898,14 @@
         "Carol L. Andrews",
         "Chayanin Angthong",
         "Jorge P. Batista",
+        "Onno L Baur",
         "Stephen Bayer",
         "Christoph Becher",
         "Gregory C. Berlet",
         "Lorraine A. T. Boakye",
-        "Alexandra J. Brown",
         "Roberto Buda",
         "James D. F. Calder",
-        "Gian Luigi Canata",
+        "Gian L. Canata",
         "Dominic S. Carreira",
         "Thomas O. Clanton",
         "Jari Dahmen",
@@ -1624,14 +1914,14 @@
         "Malcolm E. Dombrowski",
         "Mallory Ehlers",
         "Eric Ferkel",
-        "Richard D. Ferkel",
+        "Richard D Ferkel",
         "Paulo N. F. Ferrao",
-        "Mark Glazebrook",
         "Arianna L. Gianakos",
         "Eric Giza",
+        "Mark Glazebrook",
         "Mohamed Gomaa",
         "Simon Görtz",
-        "Amgad M. Haleem",
+        "Amgad M Haleem",
         "Kamran S. Hamid",
         "Laszlo Hangody",
         "Charles P. Hannon",
@@ -1645,10 +1935,10 @@
         "Stephen R. Kearns",
         "Gino M. M. J. Kerkhoffs",
         "Hak Jun Kim",
-        "Siu Wah Kong",
+        "Sui Wa Kong",
         "Sebastian Krebsbach",
         "Sameh A. Labib",
-        "Kaj T. A. Lambers",
+        "Kai T. A. Lambers",
         "Jin Woo Lee",
         "Keun Bae Lee",
         "Jeffrey S. Ling",
@@ -1658,12 +1948,12 @@
         "Kirk McCullough",
         "Adam W. Mitchell",
         "Peter N. Mittwede",
-        "Christopher D. Murawski",
+        "Christoph D. Murawski",
         "Stefan Nehrer",
         "Raluca Nicolescu",
         "Philipp Niemeyer",
         "James A. Nunley",
-        "Martin J. O’Malley",
+        "Martin O’Malley",
         "Cristian Ortiz",
         "David O. Osei-Hwedieh",
         "Jochen Paul",
@@ -1687,15 +1977,15 @@
         "Yasuhito Tanaka",
         "Hajo Thermann",
         "David B. Thordarson",
-        "Rocky Tuan",
+        "Rocky S. Tuan",
         "Victor Valderrabano",
-        "Christian J. A. van Bergen",
-        "C. Niek van Dijk",
+        "Christiaan J. A. van Bergen",
+        "Niek van Dijk",
         "Pim A. D. van Dijk",
         "Francesca Vannini",
         "Tanawat Vaseenon",
         "Monika Volesky",
-        "Cian Walls",
+        "Raymond C. Walls",
         "Markus Walther",
         "Martin Wiewiorski",
         "Xiangyang Xu",
@@ -1703,8 +1993,9 @@
         "Hua Yinghui",
         "Ichiro Yoshimura",
         "Alastair S. E. Younger",
-        "Urszala Zdanowicz",
-        "Zijun Zhang"
+        "Zsuzsa Zdanowicz",
+        "Zijun Zhang",
+        "International Society for Cartilage Repair of the Ankle"
       ],
       "url": "https://doi.org/10.1177/19386400261456897",
       "bottomLine": "Summary coming.",
@@ -1776,14 +2067,14 @@
         "Carol L. Andrews",
         "Chayanin Angthong",
         "Jorge P. Batista",
-        "Onno L. Baur",
+        "Onno L Baur",
         "Stephen Bayer",
         "Christoph Becher",
         "Gregory C. Berlet",
         "Lorraine A. T. Boakye",
         "Roberto Buda",
         "James D. F. Calder",
-        "Gian Luigi Canata",
+        "Gian L. Canata",
         "Dominic S. Carreira",
         "Thomas O. Clanton",
         "Jari Dahmen",
@@ -1791,15 +2082,15 @@
         "Christopher W. DiGiovanni",
         "Malcolm E. Dombrowski",
         "Mallory Ehlers",
-        "Richard D. Ferkel",
         "Eric Ferkel",
+        "Richard D Ferkel",
         "Paulo N. F. Ferrao",
-        "Eric Giza",
         "Arianna L. Gianakos",
+        "Eric Giza",
         "Mark Glazebrook",
         "Mohamed Gomaa",
         "Simon Görtz",
-        "Amgad M. Haleem",
+        "Amgad M Haleem",
         "Kamran S. Hamid",
         "Laszlo Hangody",
         "Charles P. Hannon",
@@ -1813,10 +2104,10 @@
         "Stephen R. Kearns",
         "Gino M. M. J. Kerkhoffs",
         "Hak Jun Kim",
-        "Siu Wah Kong",
+        "Sui Wa Kong",
         "Sebastian Krebsbach",
         "Sameh A. Labib",
-        "Kaj T. A. Lambers",
+        "Kai T. A. Lambers",
         "Jin Woo Lee",
         "Keun Bae Lee",
         "Jeffrey S. Ling",
@@ -1826,7 +2117,7 @@
         "Kirk McCullough",
         "Adam W. Mitchell",
         "Peter N. Mittwede",
-        "Christopher D. Murawski",
+        "Christoph D. Murawski",
         "Stefan Nehrer",
         "Raluca Nicolescu",
         "Philipp Niemeyer",
@@ -1857,9 +2148,9 @@
         "David B. Thordarson",
         "Rocky S. Tuan",
         "Victor Valderrabano",
-        "Christian J. A. van Bergen",
-        "Pim A. D van Dijk",
+        "Christiaan J. A. van Bergen",
         "Niek van Dijk",
+        "Pim A. D. van Dijk",
         "Francesca Vannini",
         "Tanawat Vaseenon",
         "Monika Volesky",
@@ -1871,8 +2162,9 @@
         "Hua Yinghui",
         "Ichiro Yoshimura",
         "Alastair S. E. Younger",
-        "Urszala Zdanowicz",
-        "Zijun Zhang"
+        "Zsuzsa Zdanowicz",
+        "Zijun Zhang",
+        "International Society for Cartilage Repair of the Ankle"
       ],
       "url": "https://doi.org/10.1177/19386400261456925",
       "bottomLine": "Summary coming.",
@@ -2017,42 +2309,6 @@
       "subtopics": [
         "trauma",
         "prediction"
-      ]
-    },
-    {
-      "id": "10.1016/j.spinee.2026.06.010",
-      "doi": "10.1016/j.spinee.2026.06.010",
-      "title": "Long-term outcomes of lumbar total disc arthroplasty and hybrid constructs: a systematic review",
-      "headline": "",
-      "journal": "The Spine Journal",
-      "date": "2026-06-01",
-      "month": 6,
-      "year": 2026,
-      "authors": [
-        "Samer G. Salman",
-        "Rohan Phadke",
-        "Rahul Kumar",
-        "Karmen Gill",
-        "Swapna Vaja",
-        "Nathan J. Lee",
-        "Christopher Bono"
-      ],
-      "url": "https://doi.org/10.1016/j.spinee.2026.06.010",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "reviewed": true,
-      "source": "orcid",
-      "instagram": "",
-      "pmid": "42314842",
-      "summary": "Researchers reviewed 18 studies of 3,346 people who had artificial disc replacement for low back pain, followed five or more years on average. Pain and function stayed improved, and repeat surgery rates were mostly low. It did not clearly prevent later wear in nearby discs. This may help patients weigh motion-preserving surgery.",
-      "topics": [
-        "ortho"
-      ],
-      "subtopics": [
-        "spine"
       ]
     },
     {
@@ -2560,42 +2816,6 @@
         "space-outcomes",
         "discovery"
       ]
-    },
-    {
-      "id": "10.1093/intbio/zyag025",
-      "doi": "10.1093/intbio/zyag025",
-      "title": "Spaceflight is associated with mitochondrial oxidative phosphorylation suppression and immune dysregulation that persist after return: a cross-mission transcriptomic analysis",
-      "headline": "",
-      "journal": "Integrative Biology",
-      "date": "2026-11-16",
-      "month": 11,
-      "year": 2026,
-      "authors": [
-        "Alexia Tasoula",
-        "Ethan Waisberg",
-        "Samer G Salman",
-        "Schuyler L R Patton",
-        "Amita Pal",
-        "Joseph W Guarnieri"
-      ],
-      "url": "https://doi.org/10.1093/intbio/zyag025",
-      "bottomLine": "Summary coming.",
-      "takeaways": [],
-      "technical": "",
-      "tags": [],
-      "status": "published",
-      "reviewed": true,
-      "source": "orcid",
-      "instagram": "",
-      "pmid": "43038107",
-      "summary": "Researchers combined gene activity data from 70 spaceflight comparisons across 21 tissues, including mouse studies. Genes for cell energy production were turned down in flight, more so with higher radiation, and stayed low after return in high-exposure datasets. It may help keep future space travelers healthy on long missions.",
-      "topics": [
-        "space"
-      ],
-      "subtopics": [
-        "space-molecular"
-      ],
-      "dateLocked": true
     }
   ]
 }
